@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__PubMed__search_articles",
+      "mcp__PubMed__get_article_metadata",
+      "mcp__PubMed__get_full_text_article",
+      "mcp__Notion__notion-fetch",
+      "mcp__Notion__notion-search",
+      "mcp__Notion__notion-query-data-sources"
+    ]
+  }
+}
